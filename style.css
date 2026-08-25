@@ -1,0 +1,984 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, "Times New Roman", serif;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #ffb6c9,
+            #f783a5 40%,
+            #8e3158 100%
+        );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow-x: hidden;
+    color: white;
+}
+
+
+/* ==========================================
+   CŒURS FLOTTANTS
+========================================== */
+
+.coeurs span {
+    position: fixed;
+    bottom: -50px;
+
+    font-size: 30px;
+
+    animation: monter 8s linear infinite;
+
+    opacity: 0.7;
+
+    z-index: 1;
+}
+
+.coeurs span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.coeurs span:nth-child(2) {
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.coeurs span:nth-child(3) {
+    left: 50%;
+    animation-delay: 4s;
+}
+
+.coeurs span:nth-child(4) {
+    left: 70%;
+    animation-delay: 1s;
+}
+
+.coeurs span:nth-child(5) {
+    left: 90%;
+    animation-delay: 3s;
+}
+
+@keyframes monter {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+/* ==========================================
+   PAGE D'ACCUEIL
+========================================== */
+
+.accueil {
+    width: 90%;
+    max-width: 600px;
+
+    text-align: center;
+
+    padding: 60px 30px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    border-radius: 30px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.25);
+
+    position: relative;
+
+    z-index: 10;
+}
+
+
+/* ==========================================
+   GRAND CŒUR
+========================================== */
+
+.coeur-principal {
+    font-size: 80px;
+
+    margin-bottom: 20px;
+
+    animation: battre 1.4s infinite;
+}
+
+@keyframes battre {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* ==========================================
+   TITRE
+========================================== */
+
+.accueil h1 {
+    font-size: 55px;
+
+    letter-spacing: 8px;
+
+    margin-bottom: 20px;
+
+    text-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+.sous-titre {
+    font-size: 20px;
+
+    line-height: 1.7;
+
+    margin-bottom: 35px;
+
+    opacity: 0.95;
+}
+
+
+/* ==========================================
+   BOUTONS
+========================================== */
+
+button {
+    border: none;
+
+    padding: 16px 35px;
+
+    border-radius: 50px;
+
+    background: white;
+
+    color: #b83262;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    transform: scale(1.08);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ==========================================
+   FORMULAIRE
+========================================== */
+
+.formulaire-container {
+
+    display: none;
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 30px 15px;
+
+    position: relative;
+
+    z-index: 10;
+
+    overflow-y: auto;
+}
+
+.formulaire {
+
+    width: 100%;
+
+    max-width: 600px;
+
+    padding: 40px 30px;
+
+    background: rgba(255, 255, 255, 0.18);
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+
+    border-radius: 30px;
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ==========================================
+   TITRE FORMULAIRE
+========================================== */
+
+.emoji-formulaire {
+    text-align: center;
+
+    font-size: 55px;
+
+    margin-bottom: 10px;
+}
+
+.formulaire h2 {
+    text-align: center;
+
+    font-size: 38px;
+
+    margin-bottom: 10px;
+}
+
+.description-formulaire {
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    font-size: 17px;
+}
+
+
+/* ==========================================
+   PHOTO
+========================================== */
+
+.photo-zone {
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+.photo-preview {
+
+    width: 140px;
+
+    height: 140px;
+
+    margin: 0 auto 15px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.3);
+
+    border: 4px solid rgba(255, 255, 255, 0.7);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 50px;
+
+    overflow: hidden;
+}
+
+.photo-preview img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.photo-zone label {
+
+    display: inline-block;
+
+    padding: 12px 22px;
+
+    background: white;
+
+    color: #b83262;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.photo-zone input {
+    display: none;
+}
+
+
+/* ==========================================
+   CHAMPS
+========================================== */
+
+.champ {
+    margin-bottom: 20px;
+}
+
+.champ label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+
+    font-size: 16px;
+}
+
+.champ input {
+
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: none;
+
+    outline: none;
+
+    border-radius: 15px;
+
+    font-size: 16px;
+
+    background: rgba(255, 255, 255, 0.9);
+
+    color: #5a2140;
+}
+
+.champ input:focus {
+
+    box-shadow:
+        0 0 0 3px rgba(255, 255, 255, 0.35);
+}
+
+
+/* ==========================================
+   ÂGE
+========================================== */
+
+.age-affichage {
+
+    margin-top: -5px;
+
+    margin-bottom: 20px;
+
+    padding: 14px;
+
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    text-align: center;
+
+    font-size: 18px;
+}
+
+.age-affichage strong {
+    font-size: 22px;
+}
+
+
+/* ==========================================
+   BOUTON SUIVANT
+========================================== */
+
+.bouton-suivant {
+    width: 100%;
+
+    margin-top: 10px;
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .accueil {
+        padding: 45px 20px;
+    }
+
+    .accueil h1 {
+        font-size: 38px;
+
+        letter-spacing: 5px;
+    }
+
+    .coeur-principal {
+        font-size: 65px;
+    }
+
+    .sous-titre {
+        font-size: 17px;
+    }
+
+    .formulaire {
+        padding: 30px 20px;
+    }
+
+    .formulaire h2 {
+        font-size: 32px;
+    }
+
+    .photo-preview {
+        width: 120px;
+        height: 120px;
+    }
+}
+/* ==========================================
+   TEXTAREA
+========================================== */
+
+.champ textarea {
+
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: none;
+
+    outline: none;
+
+    border-radius: 15px;
+
+    font-size: 16px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    background: rgba(255, 255, 255, 0.9);
+
+    color: #5a2140;
+
+    resize: vertical;
+
+    min-height: 100px;
+}
+
+
+.champ textarea:focus {
+
+    box-shadow:
+        0 0 0 3px rgba(255, 255, 255, 0.35);
+}
+/* ==========================================
+   CARTE FINALE
+========================================== */
+
+.carte-container {
+
+    display: none;
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 40px 15px;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    position: relative;
+
+    z-index: 10;
+
+}
+
+
+/* ==========================================
+   CARTE
+========================================== */
+
+.carte-couple {
+
+    width: 100%;
+
+    max-width: 700px;
+
+    padding: 45px 35px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.95),
+            rgba(255,235,242,0.95)
+        );
+
+    color: #7b2850;
+
+    border-radius: 35px;
+
+    border: 3px solid rgba(255,255,255,0.8);
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,0.3);
+
+    text-align: center;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* ==========================================
+   EN-TÊTE
+========================================== */
+
+.carte-header {
+
+    margin-bottom: 35px;
+}
+
+.petit-coeur {
+
+    font-size: 40px;
+
+    animation: battre 1.4s infinite;
+}
+
+.carte-header h1 {
+
+    font-size: 50px;
+
+    letter-spacing: 7px;
+
+    margin: 5px 0 10px;
+
+    color: #b83262;
+}
+
+.carte-header p {
+
+    font-size: 18px;
+
+    font-style: italic;
+}
+
+
+/* ==========================================
+   PHOTOS
+========================================== */
+
+.photos-couple {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-bottom: 35px;
+}
+
+.personne {
+
+    flex: 1;
+
+    text-align: center;
+}
+
+.photo-carte {
+
+    width: 170px;
+
+    height: 170px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    padding: 6px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff6f91,
+            #b83262
+        );
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.2);
+}
+
+.photo-carte img {
+
+    width: 100%;
+
+    height: 100%;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    background: #ffd9e5;
+}
+
+.personne h2 {
+
+    margin-top: 15px;
+
+    font-size: 25px;
+}
+
+.personne p {
+
+    margin-top: 5px;
+
+    font-size: 16px;
+}
+
+.coeur-central {
+
+    font-size: 45px;
+
+    animation: battre 1.2s infinite;
+
+    flex-shrink: 0;
+}
+
+
+/* ==========================================
+   DATE
+========================================== */
+
+.date-amour {
+
+    margin: 25px 0;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    background: #fff0f5;
+}
+
+.date-amour span {
+
+    font-size: 25px;
+}
+
+.date-amour p {
+
+    margin: 5px 0;
+
+    font-size: 16px;
+}
+
+.date-amour strong {
+
+    font-size: 24px;
+
+    color: #b83262;
+}
+
+
+/* ==========================================
+   COMPTEUR
+========================================== */
+
+.compteur {
+
+    margin: 30px 0;
+
+    padding: 25px;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f5,
+            #ffe0ea
+        );
+}
+
+.compteur h3 {
+
+    margin-bottom: 20px;
+
+    font-size: 19px;
+}
+
+.compteur-valeurs {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+}
+
+.compteur-valeurs div {
+
+    min-width: 90px;
+
+    padding: 15px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.08);
+}
+
+.compteur-valeurs strong {
+
+    display: block;
+
+    font-size: 28px;
+
+    color: #b83262;
+}
+
+.compteur-valeurs span {
+
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   MESSAGE
+========================================== */
+
+.message-amour {
+
+    padding: 25px 10px;
+
+    border-top: 1px solid #f3b7c9;
+
+    border-bottom: 1px solid #f3b7c9;
+}
+
+.separateur {
+
+    margin-bottom: 10px;
+
+    font-size: 20px;
+}
+
+.message-amour h3 {
+
+    margin-bottom: 15px;
+}
+
+.message-amour p {
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    font-style: italic;
+}
+
+
+/* ==========================================
+   SOUVENIR
+========================================== */
+
+.souvenir-amour {
+
+    padding: 25px 10px;
+}
+
+.souvenir-amour h3 {
+
+    margin-bottom: 12px;
+}
+
+.souvenir-amour p {
+
+    line-height: 1.7;
+
+    font-style: italic;
+}
+
+
+/* ==========================================
+   CHANSON
+========================================== */
+
+.chanson-amour {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    background: #fff0f5;
+
+    font-weight: bold;
+}
+
+.chanson-amour span {
+
+    font-size: 25px;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.carte-footer {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    margin-top: 30px;
+
+    font-size: 14px;
+
+    color: #b83262;
+}
+
+
+/* ==========================================
+   BOUTON TÉLÉCHARGER
+========================================== */
+
+.bouton-telecharger {
+
+    margin-top: 25px;
+
+    background: white;
+
+    color: #b83262;
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .carte-couple {
+
+        padding: 35px 20px;
+
+    }
+
+    .carte-header h1 {
+
+        font-size: 35px;
+
+        letter-spacing: 4px;
+
+    }
+
+    .photos-couple {
+
+        gap: 8px;
+
+    }
+
+    .photo-carte {
+
+        width: 120px;
+
+        height: 120px;
+
+    }
+
+    .personne h2 {
+
+        font-size: 20px;
+
+    }
+
+    .coeur-central {
+
+        font-size: 30px;
+
+    }
+
+    .compteur-valeurs {
+
+        gap: 8px;
+
+    }
+
+    .compteur-valeurs div {
+
+        min-width: 70px;
+
+        padding: 10px 5px;
+
+    }
+
+    .compteur-valeurs strong {
+
+        font-size: 23px;
+
+    }
+
+}
+.champ textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #5a2140;
+    font-family: inherit;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+.champ textarea:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35);
+}

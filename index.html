@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Nous Deux ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CŒURS ANIMÉS -->
+    <div class="coeurs">
+        <span>❤️</span>
+        <span>💕</span>
+        <span>💗</span>
+        <span>💖</span>
+        <span>💘</span>
+    </div>
+
+
+    <!-- ==============================
+         PAGE D'ACCUEIL
+    =============================== -->
+
+    <main class="accueil" id="accueil">
+
+        <div class="coeur-principal">
+            ❤️
+        </div>
+
+        <h1>NOUS DEUX</h1>
+
+        <p class="sous-titre">
+            Deux personnes, une histoire,
+            un amour à raconter. 💕
+        </p>
+
+        <button onclick="commencer()">
+            💖 Créer notre carte
+        </button>
+
+    </main>
+
+
+    <!-- ==============================
+         FORMULAIRE DE LA FEMME
+    =============================== -->
+
+    <section class="formulaire-container" id="formulaireFemme">
+
+        <div class="formulaire">
+
+            <div class="emoji-formulaire">
+                👩🏻‍❤️‍💋‍👨🏻
+            </div>
+
+            <h2>Elle 💕</h2>
+
+            <p class="description-formulaire">
+                Commençons par enregistrer ses informations.
+            </p>
+
+
+            <!-- PHOTO -->
+
+            <div class="photo-zone">
+
+                <div class="photo-preview" id="photoFemmePreview">
+                    👩
+                </div>
+
+                <label for="photoFemme">
+                    📷 Ajouter sa photo
+                </label>
+
+                <input
+                    type="file"
+                    id="photoFemme"
+                    accept="image/*"
+                >
+
+            </div>
+
+
+            <!-- NOM -->
+
+            <div class="champ">
+
+                <label for="nomFemme">
+                    Nom
+                </label>
+
+                <input
+                    type="text"
+                    id="nomFemme"
+                    placeholder="Ex : Alassani"
+                    required
+                >
+
+            </div>
+
+
+            <!-- PRÉNOM -->
+
+            <div class="champ">
+
+                <label for="prenomFemme">
+                    Prénom
+                </label>
+
+                <input
+                    type="text"
+                    id="prenomFemme"
+                    placeholder="Ex : Oumou"
+                    required
+                >
+
+            </div>
+
+
+            <!-- SURNOM -->
+
+            <div class="champ">
+
+                <label for="surnomFemme">
+                    Surnom ❤️
+                </label>
+
+                <input
+                    type="text"
+                    id="surnomFemme"
+                    placeholder="Ex : Ma princesse"
+                >
+
+            </div>
+
+
+            <!-- DATE DE NAISSANCE -->
+
+            <div class="champ">
+
+                <label for="dateNaissanceFemme">
+                    Date de naissance
+                </label>
+
+                <input
+                    type="date"
+                    id="dateNaissanceFemme"
+                    required
+                >
+
+            </div>
+
+
+            <!-- ÂGE AUTOMATIQUE -->
+
+            <div class="age-affichage">
+
+                🎂 Âge :
+
+                <strong id="ageFemme">
+                    --
+                </strong>
+
+                ans
+
+            </div>
+
+
+            <!-- VILLE -->
+
+            <div class="champ">
+
+                <label for="villeFemme">
+                    Ville / lieu de résidence
+                </label>
+
+                <input
+                    type="text"
+                    id="villeFemme"
+                    placeholder="Ex : Lomé"
+                >
+
+            </div>
+
+
+            <!-- BOUTON -->
+
+            <button
+                class="bouton-suivant"
+                onclick="validerFemme()"
+            >
+
+                Continuer vers lui 💙
+
+            </button>
+
+        </div>
+
+    </section>
+<!-- ==============================
+     FORMULAIRE DE L'HOMME
+=============================== -->
+
+<section class="formulaire-container" id="formulaireHomme">
+
+    <div class="formulaire">
+
+        <div class="emoji-formulaire">
+            👨🏻‍❤️‍👩🏻
+        </div>
+
+        <h2>Lui 💙</h2>
+
+        <p class="description-formulaire">
+            Maintenant, enregistrons ses informations.
+        </p>
+
+
+        <!-- PHOTO -->
+
+        <div class="photo-zone">
+
+            <div class="photo-preview" id="photoHommePreview">
+                👨
+            </div>
+
+            <label for="photoHomme">
+                📷 Ajouter sa photo
+            </label>
+
+            <input
+                type="file"
+                id="photoHomme"
+                accept="image/*"
+            >
+
+        </div>
+
+
+        <!-- NOM -->
+
+        <div class="champ">
+
+            <label for="nomHomme">
+                Nom
+            </label>
+
+            <input
+                type="text"
+                id="nomHomme"
+                placeholder="Ex : Mensah"
+                required
+            >
+
+        </div>
+
+
+        <!-- PRÉNOM -->
+
+        <div class="champ">
+
+            <label for="prenomHomme">
+                Prénom
+            </label>
+
+            <input
+                type="text"
+                id="prenomHomme"
+                placeholder="Ex : Karim"
+                required
+            >
+
+        </div>
+
+
+        <!-- SURNOM -->
+
+        <div class="champ">
+
+            <label for="surnomHomme">
+                Surnom ❤️
+            </label>
+
+            <input
+                type="text"
+                id="surnomHomme"
+                placeholder="Ex : Mon amour"
+            >
+
+        </div>
+
+
+        <!-- DATE DE NAISSANCE -->
+
+        <div class="champ">
+
+            <label for="dateNaissanceHomme">
+                Date de naissance
+            </label>
+
+            <input
+                type="date"
+                id="dateNaissanceHomme"
+                required
+            >
+
+        </div>
+
+
+        <!-- ÂGE -->
+
+        <div class="age-affichage">
+
+            🎂 Âge :
+
+            <strong id="ageHomme">
+                --
+            </strong>
+
+            ans
+
+        </div>
+
+
+        <!-- VILLE -->
+
+        <div class="champ">
+
+            <label for="villeHomme">
+                Ville / lieu de résidence
+            </label>
+
+            <input
+                type="text"
+                id="villeHomme"
+                placeholder="Ex : Lomé"
+            >
+
+        </div>
+
+
+        <!-- BOUTON -->
+
+        <button
+            class="bouton-suivant"
+            onclick="validerHomme()"
+        >
+
+            Continuer vers notre histoire ❤️
+
+        </button>
+
+    </div>
+
+</section>
+<!-- ==============================
+     NOTRE HISTOIRE
+=============================== -->
+
+<section class="formulaire-container" id="formulaireHistoire">
+
+    <div class="formulaire">
+
+        <div class="emoji-formulaire">
+            💕
+        </div>
+
+        <h2>Notre histoire</h2>
+
+        <p class="description-formulaire">
+            Maintenant, racontons votre histoire d'amour.
+        </p>
+
+
+        <!-- DATE DE RENCONTRE -->
+
+        <div class="champ">
+
+            <label for="dateRencontre">
+                💕 Date de votre rencontre
+            </label>
+
+            <input
+                type="date"
+                id="dateRencontre"
+                required
+            >
+
+        </div>
+
+
+        <!-- LIEU DE RENCONTRE -->
+
+        <div class="champ">
+
+            <label for="lieuRencontre">
+                📍 Où vous êtes-vous rencontrés ?
+            </label>
+
+            <input
+                type="text"
+                id="lieuRencontre"
+                placeholder="Ex : Lomé, à l'université..."
+            >
+
+        </div>
+
+
+        <!-- DATE DU PREMIER RENDEZ-VOUS -->
+
+        <div class="champ">
+
+            <label for="datePremierRendezVous">
+                🌹 Date du premier rendez-vous
+            </label>
+
+            <input
+                type="date"
+                id="datePremierRendezVous"
+            >
+
+        </div>
+
+
+        <!-- DATE DU DÉBUT DE RELATION -->
+
+        <div class="champ">
+
+            <label for="dateRelation">
+                ❤️ Date officielle de votre relation
+            </label>
+
+            <input
+                type="date"
+                id="dateRelation"
+            >
+
+        </div>
+
+
+        <!-- MESSAGE -->
+
+        <div class="champ">
+
+            <label for="messageCouple">
+                💌 Votre message d'amour
+            </label>
+
+            <textarea
+                id="messageCouple"
+                placeholder="Écrivez quelques mots sur votre histoire..."
+                rows="5"
+            ></textarea>
+
+        </div>
+
+
+        <!-- SOUVENIR -->
+
+        <div class="champ">
+
+            <label for="souvenirCouple">
+                ✨ Votre plus beau souvenir
+            </label>
+
+            <textarea
+                id="souvenirCouple"
+                placeholder="Racontez votre plus beau souvenir ensemble..."
+                rows="4"
+            ></textarea>
+
+        </div>
+
+
+        <!-- CHANSON -->
+
+        <div class="champ">
+
+            <label for="chansonCouple">
+                🎵 Votre chanson
+            </label>
+
+            <input
+                type="text"
+                id="chansonCouple"
+                placeholder="Ex : Perfect - Ed Sheeran"
+            >
+
+        </div>
+
+
+        <!-- BOUTON -->
+
+        <button
+            class="bouton-suivant"
+            onclick="validerHistoire()"
+        >
+
+            💖 Découvrir notre carte
+
+        </button>
+
+    </div>
+
+
+</section>
+<!-- ==============================
+     CARTE FINALE
+=============================== -->
+
+<section class="carte-container" id="carteFinale">
+
+    <div class="carte-couple">
+
+        <!-- EN-TÊTE -->
+
+        <div class="carte-header">
+
+            <div class="petit-coeur">
+                ❤️
+            </div>
+
+            <h1>NOUS DEUX</h1>
+
+            <p>
+                Notre histoire, notre amour
+            </p>
+
+        </div>
+
+
+        <!-- PHOTOS -->
+
+        <div class="photos-couple">
+
+            <!-- FEMME -->
+
+            <div class="personne">
+
+                <div class="photo-carte">
+
+                    <img
+                        id="photoCarteFemme"
+                        src=""
+                        alt="Elle"
+                    >
+
+                </div>
+
+                <h2 id="nomCarteFemme">
+                    Elle
+                </h2>
+
+                <p id="ageCarteFemme">
+                    --
+                </p>
+
+            </div>
+
+
+            <!-- CŒUR CENTRAL -->
+
+            <div class="coeur-central">
+                ❤️
+            </div>
+
+
+            <!-- HOMME -->
+
+            <div class="personne">
+
+                <div class="photo-carte">
+
+                    <img
+                        id="photoCarteHomme"
+                        src=""
+                        alt="Lui"
+                    >
+
+                </div>
+
+                <h2 id="nomCarteHomme">
+                    Lui
+                </h2>
+
+                <p id="ageCarteHomme">
+                    --
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- DATE -->
+
+        <div class="date-amour">
+
+            <span>💕</span>
+
+            <p>
+                Ensemble depuis
+            </p>
+
+            <strong id="dateCarte">
+                --
+            </strong>
+
+        </div>
+
+
+        <!-- COMPTEUR -->
+
+        <div class="compteur">
+
+            <h3>
+                ⏳ Notre histoire dure depuis
+            </h3>
+
+            <div class="compteur-valeurs">
+
+                <div>
+                    <strong id="annees">
+                        0
+                    </strong>
+
+                    <span>ans</span>
+                </div>
+
+                <div>
+                    <strong id="mois">
+                        0
+                    </strong>
+
+                    <span>mois</span>
+                </div>
+
+                <div>
+                    <strong id="jours">
+                        0
+                    </strong>
+
+                    <span>jours</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MESSAGE -->
+
+        <div class="message-amour">
+
+            <div class="separateur">
+                ✨
+            </div>
+
+            <h3>
+                💌 Notre message
+            </h3>
+
+            <p id="messageCarte">
+                Notre histoire est unique. ❤️
+            </p>
+
+        </div>
+
+
+        <!-- SOUVENIR -->
+
+        <div class="souvenir-amour">
+
+            <h3>
+                ✨ Notre plus beau souvenir
+            </h3>
+
+            <p id="souvenirCarte">
+                Un souvenir précieux...
+            </p>
+
+        </div>
+
+
+        <!-- CHANSON -->
+
+        <div class="chanson-amour">
+
+            <span>
+                🎵
+            </span>
+
+            <p id="chansonCarte">
+                Notre chanson
+            </p>
+
+        </div>
+
+
+        <!-- FOOTER -->
+
+        <div class="carte-footer">
+
+            <span>❤️</span>
+
+            <span>Pour toujours</span>
+
+            <span>❤️</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- BOUTON -->
+
+    <button
+        class="bouton-telecharger"
+        onclick="telechargerCarte()"
+    >
+
+        📥 Télécharger notre carte
+
+    </button>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+</section>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
